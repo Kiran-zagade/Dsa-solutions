@@ -1,6 +1,5 @@
 # Write your MySQL query statement below
-SELECT pro.product_name,sa.year,sa.price
-FROM Product pro
-JOIN Sales sa
-ON(pro.product_id=sa.product_id)
-;
+SELECT pr.product_name,sa.year,sa.price
+FROM Sales sa
+JOIN Product pr
+ON(sa.product_id=pr.product_id);
